@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "kilof",
+  "version": "1.0.0",
+  "name": "Kilof",
+  "description": "Komenda /kilof: kilofy 3x3, 5x5, 7x7, 9x9, tunelowy i zylowy.",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["pl.kilof.KilofMod"]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
